@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sayı Pusulası: Ön · Arka · Üst · Alt | MatFabe</title>
-    <meta name="description" content="Sayı Pusulası: Bir sayının önü, arkası, üstü ve altını sürükle-bırak ile eğlenerek öğreten ücretsiz matematik oyunu. Hemen oyna!">
+    <title>Sayı Pusulası: Sayının Yönleri Oyunu | MatFabe</title>
+    <meta name="description" content="Sayı Pusulası: Sayının önü, arkası, üstü ve altını sürükle-bırak ile eğlenerek öğreten ücretsiz matematik oyunu. Hemen oyna!">
     <link rel="canonical" href="https://www.matfabe.com/oyunlar/sayi-pusulasi">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <meta property="og:site_name" content="MatFabe">
     <meta property="og:locale" content="tr_TR">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Sayı Pusulası: Ön · Arka · Üst · Alt | MatFabe">
-    <meta property="og:description" content="Sayı Pusulası: Bir sayının önü, arkası, üstü ve altını sürükle-bırak ile eğlenerek öğreten ücretsiz matematik oyunu. Hemen oyna!">
+    <meta property="og:title" content="Sayı Pusulası: Sayının Yönleri Oyunu | MatFabe">
+    <meta property="og:description" content="Sayı Pusulası: Sayının önü, arkası, üstü ve altını sürükle-bırak ile eğlenerek öğreten ücretsiz matematik oyunu. Hemen oyna!">
     <meta property="og:url" content="https://www.matfabe.com/oyunlar/sayi-pusulasi">
     <meta property="og:image" content="https://www.matfabe.com/og.png">
     <meta name="twitter:card" content="summary_large_image">
@@ -163,7 +163,7 @@
             align-items: center;
             justify-content: center;
             padding: 4px 0;
-            min-height: 330px; 
+            min-height: 335px; 
         }
 
         .game-area {
@@ -198,13 +198,13 @@
             background: #f8f9fa;
             border: 2px solid #e9ecef;
             border-radius: 18px;
-            padding: 14px 8px;
+            padding: 14px 6px;
             display: grid;
             grid-template-columns: 1fr auto auto auto 1fr;
             grid-template-rows: auto auto auto auto auto;
             align-items: center;
             justify-items: center;
-            gap: 4px 5px;
+            gap: 4px 4px;
             box-shadow: inset 0 2px 6px rgba(0,0,0,0.04);
         }
 
@@ -220,7 +220,7 @@
 
         .dir-arrow {
             color: #7f8c8d;
-            font-size: clamp(16px, 4.5vw, 22px);
+            font-size: clamp(15px, 4vw, 20px);
             font-weight: 900;
             line-height: 1;
             user-select: none;
@@ -231,22 +231,22 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 4px 6px;
+            padding: 4px 4px;
             user-select: none;
             white-space: nowrap;
         }
 
         .center-number {
             color: #2c3e50;
-            font-size: clamp(32px, 9.5vw, 46px);
+            font-size: clamp(28px, 8.5vw, 44px);
             font-weight: 900;
             line-height: 1;
         }
 
         .drop-zone {
-            width: clamp(72px, 21vw, 98px);
-            min-height: clamp(44px, 11.5vw, 52px);
-            padding: 4px 6px;
+            width: clamp(82px, 24vw, 114px);
+            min-height: clamp(46px, 12vw, 54px);
+            padding: 5px 6px;
             border-radius: 14px;
             background: #fef9e7;
             color: #d35400;
@@ -276,7 +276,7 @@
             background: #27ae60;
             color: #ffffff;
             border: 3px solid #2ecc71;
-            font-size: clamp(15px, 4vw, 18px);
+            font-size: clamp(12px, 3.2vw, 14.5px);
             transform: scale(1.02);
             box-shadow: 0 4px 12px rgba(39, 174, 96, 0.35);
             cursor: default;
@@ -290,7 +290,7 @@
         }
 
         .drag-prompt {
-            font-size: 17px;
+            font-size: 18px;
             font-weight: 900;
             color: #2c3e50;
             letter-spacing: 0.2px;
@@ -301,16 +301,15 @@
             grid-template-columns: repeat(2, 1fr);
             gap: 10px;
             width: 100%;
-            max-width: 340px;
         }
 
         .drag-card {
             background-color: #f1c40f;
-            color: #2c3e50;
+            color: #1e272e;
             border: 3px solid #f39c12;
-            min-height: 54px;
-            padding: 6px 8px;
-            border-radius: 14px;
+            min-height: 60px;
+            padding: 8px 6px;
+            border-radius: 15px;
             cursor: grab;
             transition: transform 0.2s, background-color 0.2s, opacity 0.2s, box-shadow 0.2s;
             box-shadow: 0 4px 8px rgba(0,0,0,0.14);
@@ -318,9 +317,9 @@
             align-items: center;
             justify-content: center;
             text-align: center;
-            font-size: clamp(16px, 4.2vw, 19px);
+            font-size: clamp(14.5px, 4.3vw, 19px);
             font-weight: 900;
-            line-height: 1.2;
+            line-height: 1.15;
             user-select: none;
             touch-action: none;
         }
@@ -357,15 +356,15 @@
             background-color: #f39c12;
             color: #ffffff;
             border: 3px solid #d68910;
-            border-radius: 14px;
-            padding: 6px 8px;
+            border-radius: 15px;
+            padding: 8px 6px;
             display: flex;
             align-items: center;
             justify-content: center;
             text-align: center;
-            font-size: clamp(16px, 4.2vw, 19px);
+            font-size: clamp(14.5px, 4.3vw, 19px);
             font-weight: 900;
-            line-height: 1.2;
+            line-height: 1.15;
             box-shadow: 0 12px 24px rgba(0,0,0,0.28);
             transform: scale(1.06);
             user-select: none;
@@ -550,7 +549,7 @@
 <div id="start-screen" class="container wide-container">
     <a href="/oyunlar#sayi-pusulasi" class="btn-redirect-main">×</a>
     <h1>🧭 Sayı Pusulası</h1>
-    <p class="level-subtitle">Sayının Önü, Arkası, Üstü ve Altını Doğru Kutulara Sürüklemeye Hazır mısın?<br>Hemen Başla!</p>
+    <p class="level-subtitle">Sayının ÖNÜ, ARKASI, ÜSTÜ ve ALTI Etiketlerini Doğru Kutulara Sürüklemeye Hazır mısın?<br>Hemen Başla!</p>
     
     <button class="btn-start-game" onclick="startGame()">▶ OYNA</button>
 
@@ -667,10 +666,10 @@
 
 <script>
     const DIRECTIONS = [
-        { id: 'on', label: 'Ön' },
-        { id: 'arka', label: 'Arka' },
-        { id: 'ust', label: 'Üst' },
-        { id: 'alt', label: 'Alt' }
+        { id: 'on', label: 'Sayının ÖNÜ' },
+        { id: 'arka', label: 'Sayının ARKASI' },
+        { id: 'ust', label: 'Sayının ÜSTÜ' },
+        { id: 'alt', label: 'Sayının ALTI' }
     ];
 
     // 10'un katı olmalı: her 10 soruda kesin 5 negatif, 5 pozitif sayı üretilir
@@ -1122,7 +1121,7 @@
         const titleDiv = document.createElement('div');
         titleDiv.className = 'target-group-title';
         titleDiv.innerHTML = `
-            <span>Sayılar (Ön · Arka · Üst · Alt)</span>
+            <span>Sayılar (ÖNÜ · ARKASI · ÜSTÜ · ALTI)</span>
             <span class="group-meta">✔ ${correctCount} · ✖ ${wrongCount}</span>
         `;
 
